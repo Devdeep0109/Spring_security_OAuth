@@ -1,0 +1,76 @@
+# =========================
+# Build & IDE directories
+# =========================
+target/
+out/
+build/
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+
+# VS Code
+.vscode/
+
+# =========================
+# Logs & Temp Files
+# =========================
+*.log
+logs/
+temp/
+*.tmp
+
+# =========================
+# OS-specific files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Spring Boot config secrets
+# =========================
+# DO NOT COMMIT REAL PROPERTY FILES
+src/main/resources/application.properties
+src/main/resources/application.yml
+
+# If using profiles, ignore them too
+src/main/resources/application-dev.properties
+src/main/resources/application-prod.properties
+src/main/resources/application-local.properties
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# Maven
+# =========================
+.mvn/wrapper/maven-wrapper.jar
+**/maven-status/*
+**/generated-sources/*
+dependency-reduced-pom.xml
+
+# =========================
+# Java
+# =========================
+*.class
+*.jar
+*.war
+*.ear
+
+# =========================
+# Misc
+# =========================
+*.backup
+*.swp
+*.bak
